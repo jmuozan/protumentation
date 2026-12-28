@@ -14,7 +14,7 @@ Els materials són els acers de cementació, rectificats després del tremp; els
 
 ## Generació del perfil del dentat
 
-Perquè dos rodes transmeten una relació de transmissió constant, els seus perfils han de ser conjugats i complir amb la llei d'engrane: la normal comuna a ambdós perfils al punt de contacte ha de passar en tots els instants per un punt fixe de la línia de centres. El perfil que compleix aquesta llei amb els majors avantatges és l'envoltant de cercle, corba descrita per un punt d'una recta que roda sense lliscar sobre la circumferència base. La força entre dents actua segons aquesta línia i la relació de transmissió no s'altera amb xicotetes variacions de la distància entre centres. 
+Perquè dos rodes transmeten una relació de transmissió constant, els seus perfils han de ser conjugats i complir amb la llei d'engrane: la normal comuna a ambdós perfils al punt de contacte ha de passar en tots els instants per un punt fixe de la línia de centres. El perfil que compleix aquesta llei amb els majors avantatges és l'envoltant de cercle, corba descrita per un punt d'una recta que roda sense lliscar sobre la circumferència base. La força entre dents actua segons aquesta línia i la relació de transmissió no s'altera amb xicotetes variacions de la distància entre centres.
 
 La roda es defineix per la cremallera de referència de flancs rectes inclinats 20 graus, altura de cap igual al mòdul i altura de peu igual a 1,25 el mòdul. Per aquest motiu es fonamenta el tallat per generació, en el qual, la ferramenta reprodueix la cremallera i amb el moviment de rodadura sincronitzat amb la peça genera el perfil com l'envoltant de les seues posicions successives; en el tallat per forma, la fresa reprodueix el forat entre dents.
 
